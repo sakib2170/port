@@ -1,0 +1,131 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+.about-section{
+  padding-top: 40px;
+}
+
+.exist-section{
+  padding-top: 45px;
+}
+.exist-section h2{
+  padding-bottom: 20px;
+}
+.Skills-section{
+  padding-top: 45px;
+}
+.Skills-section h2{
+  padding-bottom: 20px;
+}
+
+
+.carousel-section img{
+  height: 500px;
+}
+
+.clink-feedback h2{
+  padding-top: 45px;
+}
+
+.testimonials-section h2{
+  padding-top: 45px;
+}
+
+
+.client .card img{
+    border-radius: 50%;
+}
+.about-bg img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+ .bio{
+  padding-top: 45px;
+ }
+
+.intro-section {
+  padding-right: 45px;
+  padding-top: 50px;
+} 
+.biography-section {
+  padding: 80px 0;
+  background: #4f77461c;
+}
+.bio-content h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #0ea5a4;
+  position: relative;
+}
+
+.bio-content h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #0ea5a4;
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  border-radius: 2px;
+}
+
+.bio-content p {
+  font-size: 1rem;
+  color: #374151;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.bio-details {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.bio-details li {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: #111827;
+}
+
+.bio-details strong {
+  color: #0ea5a4;
+}
+form{
+  padding: 50px;
+  
+}
+textarea{
+  resize: none;
+}
+
+.hero-farming img{
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+.hero-farming{
+    position: relative;
+}
+.hero-farming .caption{
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 1;
+    text-transform: uppercase;
+    font-size: 52px;
+    font-weight: 900;
+    color: #fff;
+}
+.hero-farming h2{
+    font-size: 62px;
+    color: #ff0018;
+    font-weight: bold;
+}
